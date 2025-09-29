@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Siddarth Portfolio</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body, html {
+      height: 100%;
+      overflow: hidden;
+    }
+
+    .container {
+      display: flex;
+      width: 200vw; 
+      height: 100vh;
+    }
+
+    section {
+      width: 100vw;
+      height: 100vh;
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      font-size: 1.2rem;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .home {
+      background: #4facfe;
+    }
+
+    .about {
+      background: #43e97b;
+    }
+
+    img {
+      border-radius: 50%;
+      margin-bottom: 20px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    }
+
+    .details {
+      margin-top: 10px;
+      font-size: 1rem;
+      line-height: 1.6;
+    }
+
+    .skills {
+      margin-top: 20px;
+      background: rgba(255, 255, 255, 0.2);
+      padding: 15px;
+      border-radius: 10px;
+      display: inline-block;
+    }
+
+    .skills h2 {
+      margin-bottom: 10px;
+      font-size: 1.4rem;
+      color: #fff;
+    }
+
+    .skills ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    .skills ul li {
+      margin: 5px 0;
+      font-size: 1rem;
+    }
+
+    button {
+      margin-top: 20px;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 5px;
+      background: white;
+      color: #333;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #ddd;
+    }
+
+    a {
+      color: white;
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container" id="slider">
+    <!-- Home Page -->
+    <section class="home">
+      <img src="Siddarthimage.jpeg" alt="Siddarth" width="200" height="200">
+      <h1>Hi, I'm Siddarth K</h1>
+      <p>Aspiring Full Stack Developer | Designer | Coder</p>
+
+      <div class="details">
+        📧 <a href="mailto:siddarthkulandaivel@gmail.com">siddarthkulandaivel@gmail.com</a><br>
+        📱 <a href="tel:9489324648">9489324648</a><br>
+        📍 Coimbatore<br>
+        🔗 <a href="https://www.linkedin.com/in/siddarth-kulandaivel-90a0ba2b9/" target="_blank">LinkedIn</a><br>
+        🐱 <a href="https://github.com/Siddarth1803" target="_blank">GitHub</a>
+      </div>
+
+      <button onclick="goToPage(1)">See My Work →</button>
+    </section>
+
+    
+    <section class="about">
+      <h1>My Portfolio</h1>
+      <p>Here you can showcase your projects.</p>
+
+      <div class="details">
+        📧 <a href="mailto:siddarthkulandaivel@gmail.com">siddarthkulandaivel@gmail.com</a><br>
+        📱 <a href="tel:9489324648">9489324648</a><br>
+        📍 Coimbatore<br>
+        🔗 <a href="https://www.linkedin.com/in/siddarth-kulandaivel-90a0ba2b9/" target="_blank">LinkedIn</a><br>
+        🐱 <a href="https://github.com/Siddarth1803" target="_blank">GitHub</a>
+      </div>
+
+     
+      <div class="skills">
+        <h2>My Skills</h2>
+        <ul>
+          <li>⚡ C</li>
+          <li>⚡ C++</li>
+          <li>⚡ SQL</li>
+          <li>⚡ HTML</li>
+          <li>⚡ CSS</li>
+          <li>⚡ Java</li>
+          <li>⚡ JavaScript</li>
+        </ul>
+      </div>
+
+      <button onclick="goToPage(0)">← Back Home</button>
+    </section>
+  </div>
+
+  <script>
+    const slider = document.getElementById("slider");
+
+    function goToPage(pageIndex) {
+      slider.style.transform = `translateX(-${pageIndex * 100}vw)`;
+    }
+  </script>
+
+</body>
+</html>
